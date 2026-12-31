@@ -21,7 +21,6 @@
 ##  My Focus Areas
 - Full-Stack Development
 - Data Engineering
-- Software Testing/QA (SDET)
 
 
 ##  GitHub Stats & Trophies
